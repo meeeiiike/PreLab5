@@ -1,4 +1,4 @@
-package ie.atu.prelab5.entity;
+package ie.atu.prelab5;
 
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
